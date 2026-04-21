@@ -8,14 +8,14 @@
     text-decoration: none;
     display: block;
     transition: all 0.3s ease;
-    width: 100%; 
+    width: 100%;
     max-width: 280px;
     margin: 0 auto;
-
+    border: 2px solid #0b0f19;
 
     &:hover {
         transform: translateY(-8px) scale(1.02);
-        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 20px 40px rgba(212, 212, 212, 0.5);
     }
 
     &:hover .card_top {
@@ -28,6 +28,8 @@
         box-shadow: #00e0ff;
     }
 }
+
+
 
 .card_top {
     height: 180px;
@@ -50,9 +52,10 @@
 }
 
 
+
 .card_bottom {
     padding: 20px;
-    background: #05070d;
+    background: hsl(320, 95%, 24%);
 }
 
 .card_bottom h3 {
@@ -96,15 +99,16 @@
     margin-left: auto;
     margin-right: auto;
     padding: 0 20px;
+    padding-bottom: 80px;
+
 }
 
 
 .project_titlee {
     font-size: 36px;
     font-weight: bold;
-
     text-align: center;
-    margin-top: 30px;
+    padding-top: 30px;
 }
 
 .Shamshod {
@@ -153,6 +157,7 @@
     .card {
         width: 100%;
     }
+    
 }
 
 

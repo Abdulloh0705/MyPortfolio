@@ -3,10 +3,7 @@ import { HiArrowDown } from 'react-icons/hi';
 import './header.scss'
 import { GrReactjs } from "react-icons/gr";
 import { Link, } from 'react-router-dom';
-import { FaCss3Alt, FaFigma, FaGithub, FaJsSquare } from 'react-icons/fa';
-import { IoLogoHtml5 } from 'react-icons/io';
-import { BiLogoTypescript } from 'react-icons/bi';
-import { VscVscodeInsiders } from 'react-icons/vsc';
+
 const Header = () => {
   return (
     <>
@@ -58,18 +55,8 @@ const Header = () => {
             </div>
 
           </div>
-          <div className="header_icons">
-            <div className="left">
-              <GrReactjs className='left_icon' />    <FaJsSquare className='left_icon' />
 
-              <div className="svg"> <IoLogoHtml5 className='left_icon' />   <FaCss3Alt className='left_icon' /> </div>
-            </div>
-            <div className="right">
-              <FaGithub className='right_icon' />   <BiLogoTypescript className='right_icon' />
 
-              <div className="svgs"><FaFigma className='right_icon' />    <VscVscodeInsiders className='right_icon' /> </div>
-            </div>
-          </div>
 
         </div>
       </div>

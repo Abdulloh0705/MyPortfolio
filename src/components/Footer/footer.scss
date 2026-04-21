@@ -1,5 +1,5 @@
 .footer {
-  background-color: #000;
+  background-color: transparent;
   text-align: center;
   color: #fff;
   padding: 20px 0;
@@ -109,7 +109,7 @@
   }
 
   &_.footer {
-    background-color: #111;
+    background-color: transparent;
     padding: 1rem;
     text-align: center;
 
@@ -126,7 +126,8 @@
 
 
 .footerr {
-  background-color: #0a0a0a;
+  background-color: transparent;
+  border: 2px solid #ffffff;
   padding: 20px;
   width: 300px;
   border-radius: 8px;
@@ -134,7 +135,7 @@
   font-family: Arial, sans-serif;
 
   &__title {
-    font-weight: 700;
+    font-weight: 600;
     font-size: 20px;
     margin-bottom: 16px;
   }
@@ -143,16 +144,21 @@
     display: flex;
     flex-direction: column;
     gap: 13px;
+
+
   }
 
   &__row {
     display: flex;
     gap: 16px;
+
+
   }
 
   &__input {
-    background-color: #222;
-    border: none;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+
     border-radius: 6px;
     padding: 8px 12px;
     color: #eee;
@@ -162,21 +168,28 @@
 
     &.small {
       width: 50%;
+
     }
 
     &::placeholder {
-      color: #666;
+      color: #fffbfb;
+
+
+      padding: 5px;
+      border-radius: 6px;
+      padding-top: 3px;
     }
 
     &:focus {
       outline: none;
       border: 1px solid #1de9ff;
-      background-color: #333;
+      background-color: transparent;
+
     }
   }
 
   &__textarea {
-    background-color: #222;
+    background-color: transparent;
     border: none;
     border-radius: 6px;
     padding: 8px 12px;
@@ -184,6 +197,7 @@
     font-size: 14px;
     resize: vertical;
     min-height: 80px;
+    border: 1px solid #ffffff;
 
     &::placeholder {
       color: #666;
@@ -192,7 +206,7 @@
     &:focus {
       outline: none;
       border: 1px solid #1de9ff;
-      background-color: #333;
+      background-color: transparent;
     }
   }
 
@@ -304,14 +318,15 @@
   }
 
   .footerr__textarea {
-    background-color: #222;
-    border: none;
+    background-color: transparent;
+
     border-radius: 6px;
     padding: 8px 12px;
     color: #eee;
     font-size: 14px;
     resize: vertical;
     min-height: 60px;
+
   }
 
 

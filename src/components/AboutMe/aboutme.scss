@@ -1,6 +1,5 @@
 .about {
 
-
     &_title {
         font-size: 45px;
         color: rgb(164, 213, 255);
@@ -14,7 +13,7 @@
     }
 
     span {
-        color: rgb(226, 7, 109);
+        color: rgb(255, 255, 255);
     }
 
     &_box {
@@ -62,6 +61,8 @@
 .Im_img {
     width: 20%;
 
+    border-radius: 15px;
+    box-shadow: 0 0 10px 10px #38bdf8;
 }
 
 
@@ -73,11 +74,8 @@
 }
 
 .yusuf_box {
-
     display: flex;
     justify-content: space-between;
-
-
 }
 
 .last_box {
@@ -311,7 +309,85 @@
 
 
 
+
+
+
+.header_ui {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    display: none;
+}
+
+.phone_span {
+    color: #fff;
+}
+
+
+.phone {
+    width: 200px;
+    height: 380px;
+    border: 12px solid #222;
+    border-radius: 35px;
+    background: black;
+    position: relative;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+.screen {
+    width: 100%;
+    height: 100%;
+    background: #000;
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.status_bar {
+    height: 40px;
+    padding: 0 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+
+.icons {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.battery {
+    font-size: 13px;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    color: #00ffcc;
+    font-family: monospace;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+
+
 @media (max-width: 1140px) {
+    .header_ui {
+        margin-top: 80px;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        padding-top: 40px;
+    }
 
     .about_box {
         flex-direction: column;
@@ -322,7 +398,7 @@
     }
 
     .yusuf_box {
-        flex-direction: column;
+        flex-direction: column-reverse;
         align-items: center;
         justify-content: center;
         gap: 20px;
@@ -435,6 +511,16 @@
 
 /* 600px */
 @media (max-width: 600px) {
+
+    .header_ui {
+        margin-top: 0px;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        padding-top: 40px;
+    }
+
+
     .experience {
         row-gap: 15px;
         margin-top: 10px;
@@ -472,6 +558,15 @@
 
 
 @media (max-width: 500px) {
+    .header_ui {
+        margin-top: 0px;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        padding-top: 40px;
+        padding-bottom: 100px;
+    }
+
     .experience {
         row-gap: 15px;
         margin-top: 0px;
@@ -499,7 +594,7 @@
     }
 
     .last_box {
-        margin-bottom: 85px;
+        margin-bottom: 0px;
     }
 
     .phone_text span {
@@ -519,6 +614,16 @@
 
 @media (max-width: 400px) {
 
+    .header_ui {
+        margin-top: 0px;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto;
+        padding-top: 0px;
+        padding-bottom: 170px;
+    }
+
+
     .phone_card {
         width: 250px;
         padding: 18px 0px 18px 18px;
@@ -526,7 +631,7 @@
 
 
     .last_box {
-        margin-bottom: 185px;
+        margin-bottom: 20px;
     }
 
     .about_title {
@@ -554,4 +659,14 @@
     .Im_img {
         width: 55%;
     }
+}
+
+
+@media (max-width: 360px) {
+
+    .header_ui {
+        margin-top: 0px;
+        padding-bottom: 190px;
+    }
+
 }

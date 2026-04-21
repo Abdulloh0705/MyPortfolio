@@ -4,6 +4,7 @@ import { FiPhone } from "react-icons/fi";
 import "./aboutme.scss";
 import { MdOutlineWorkOutline } from "react-icons/md";
 import Im from "../../assets/img/Im.png";
+import { TypeAnimation } from "react-type-animation";
 
 
 
@@ -104,9 +105,44 @@ const AboutMe = () => {
 
                             <div className="phone_text">
                                 <span>Phone</span>
-                                <a href="tel:+998335004510">+998 (77) 455 64 83</a>
+                                <a href="tel:+998774556483">+998 (77) 455 64 83</a>
                             </div>
                         </div>
+                    </div>
+
+
+
+                    <div className="header_ui">
+                        <div className="phone">
+                            <div className="screen">
+                                <div className="status_bar">
+                                    <span className="phone_span">9:41</span>
+
+                                    <div className="icons">
+                                        <span className="phone_span">📶📡</span>
+                                        <span className="battery">🔋87%</span>
+                                    </div>
+                                </div>
+
+                                <div className="content">
+                                    <TypeAnimation
+                                        sequence={[
+                                            "Hi 👋",
+                                            1000,
+                                            "My name is Yusuf",
+                                            1000,
+                                            "I'm Frontend developer",
+                                            1000,
+
+                                        ]}
+                                        speed={50}
+                                        repeat={Infinity}
+                                    />
+                                </div>
+                            </div>
+                        </div>
+
+
                     </div>
                 </div>
             </div>
